@@ -1,0 +1,65 @@
+# --- Python artifacts ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments / local tooling ---
+.venv/
+venv/
+env/
+.python-version
+.ipynb_checkpoints/
+
+# --- Environment and secret material ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.kdbx
+secrets.*
+credentials.*
+*secret*
+
+# --- SSH/GPG key material ---
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.asc
+
+# --- Logs and scheduler outputs ---
+logs/
+*.log
+*.out
+*.err
+slurm-*.out
+
+# --- Generated reports, plots, and derived outputs ---
+plots/
+full_assembly/
+filtered_assembly/
+data/
+*.png
+*.svg
+*.pdf
+*.jpg
+*.jpeg
+*.html
+*.csv
+
+# --- Generated summary logs/tables from assembly runs ---
+summary_stats_log.txt
+ge1000_summary_stats.txt
+
+# --- Local OS/editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
